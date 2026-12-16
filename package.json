@@ -7,7 +7,7 @@
   "homepage": "https://agentnativeregistry.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/cushmachine/anr-standard.git"
+    "url": "git+https://github.com/cushmachine/anr-standard.git"
   },
   "keywords": [
     "mcp",
@@ -20,8 +20,8 @@
     "benchmark"
   ],
   "bin": {
-    "anr-audit": "./bin/anr-audit.mjs",
-    "anr-mcp": "./bin/anr-mcp.mjs"
+    "anr-audit": "bin/anr-audit.mjs",
+    "anr-mcp": "bin/anr-mcp.mjs"
   },
   "files": [
     "bin/",
