@@ -1,0 +1,46 @@
+{
+  "version": "1.0",
+  "offering_type": "physical_commerce",
+  "sections": [
+    {
+      "id": "catalog_discovery",
+      "name": "Catalog & Discovery",
+      "description": "Can an agent read products, pricing, and stock without scraping brittle HTML or calling sales?",
+      "tier": "public",
+      "checks": [
+        { "id": "has_product_jsonld", "label": "Structured Schema.org Product/Offer JSON-LD on product pages", "points": 1 },
+        { "id": "has_sitemap_or_feed", "label": "Public sitemap or machine-readable product catalog/feed", "points": 1 },
+        { "id": "public_pricing", "label": "Prices publicly visible (no 'request a quote' or login gate)", "points": 1 },
+        { "id": "public_inventory_status", "label": "Live stock/availability status visible on product pages", "points": 1 },
+        { "id": "has_llms_txt_or_agent_docs", "label": "Publishes llms.txt, agent docs, or public commerce API", "points": 1 }
+      ]
+    },
+    {
+      "id": "agentic_checkout",
+      "name": "Agentic Checkout & Protocols",
+      "description": "Can an agent complete checkout cleanly with transparent shipping and return terms?",
+      "tier": "public",
+      "checks": [
+        { "id": "guest_checkout", "label": "Supports guest checkout without mandatory account creation", "points": 1 },
+        { "id": "no_checkout_captcha", "label": "Site and checkout not blocked by aggressive CAPTCHA/bot walls", "points": 1 },
+        { "id": "supports_agent_protocol", "label": "Supports agentic commerce protocol (MCP, ACP, UCP, or Storefront API)", "points": 1 },
+        { "id": "transparent_shipping_costs", "label": "Shipping rates and delivery estimates shown before payment", "points": 1 },
+        { "id": "transparent_return_policy", "label": "Public, clear return and warranty policy", "points": 1 }
+      ]
+    },
+    {
+      "id": "procurement_autonomy",
+      "name": "Procurement Autonomy",
+      "description": "Can an agent buy, track, and reconcile orders end-to-end without human phone calls?",
+      "tier": "public",
+      "checks": [
+        { "id": "no_sales_call_required", "label": "Standard items purchasable online without talking to sales", "points": 1 },
+        { "id": "no_minimum_order", "label": "No restrictive minimum order quantity for single-unit buys", "points": 1 },
+        { "id": "self_serve_bulk_pricing", "label": "Volume/business tier pricing posted publicly online", "points": 1 },
+        { "id": "programmatic_order_tracking", "label": "Order tracking accessible via link/email/API without login wall", "points": 1 },
+        { "id": "instant_invoice_receipt", "label": "Automatic downloadable invoice/receipt for accounting", "points": 1 },
+        { "id": "standard_payment_methods", "label": "Accepts standard cards/wallets (not PO/wire-only)", "points": 1 }
+      ]
+    }
+  ]
+}

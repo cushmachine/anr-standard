@@ -1,0 +1,41 @@
+{
+  "name": "anr-standard",
+  "version": "2.1.0",
+  "description": "Open Agent-Native Registry scoring standard, zero-dependency URL auditor CLI (anr-audit), stdio MCP bridge (anr-mcp), and /sota agent skill.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://agentnativeregistry.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cushmachine/anr-standard.git"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-agents",
+    "llms-txt",
+    "openapi",
+    "agent-native",
+    "cli",
+    "benchmark"
+  ],
+  "bin": {
+    "anr-audit": "./bin/anr-audit.mjs",
+    "anr-mcp": "./bin/anr-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "rubrics/",
+    "skills/",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
+}

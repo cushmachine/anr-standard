@@ -1,0 +1,78 @@
+{
+  "version": "1.0",
+  "sections": [
+    {
+      "id": "discovery",
+      "name": "Discovery",
+      "description": "Can an agent find and understand this tool without a web search?",
+      "tier": "public",
+      "checks": [
+        { "id": "has_openapi_spec", "label": "Published OpenAPI/Swagger spec", "points": 1 },
+        { "id": "has_llms_txt", "label": "Has llms.txt or llms-full.txt", "points": 1 },
+        { "id": "has_mcp_server", "label": "Has an MCP server (official or well-maintained)", "points": 1 },
+        { "id": "mcp_in_registry", "label": "MCP server listed in a public registry", "points": 1 },
+        { "id": "docs_public", "label": "API reference docs are publicly accessible", "points": 1 },
+        { "id": "docs_code_examples", "label": "Docs include runnable code examples", "points": 1 },
+        { "id": "has_changelog", "label": "Has a public changelog or release notes", "points": 1 },
+        { "id": "has_status_page", "label": "Has a public status page", "points": 1 }
+      ]
+    },
+    {
+      "id": "auth",
+      "name": "Auth & Onboarding",
+      "description": "Can an agent create an account and get credentials without human intervention?",
+      "tier": "public",
+      "checks": [
+        { "id": "no_captcha", "label": "Signup does not require CAPTCHA", "points": 1 },
+        { "id": "no_phone_verification", "label": "Signup does not require phone verification", "points": 1 },
+        { "id": "api_key_auth", "label": "Supports API key auth (not only OAuth)", "points": 1 },
+        { "id": "no_manual_approval", "label": "API key obtainable without manual approval", "points": 1 },
+        { "id": "no_billing_required", "label": "No mandatory billing info to start", "points": 1 },
+        { "id": "signup_no_org_required", "label": "Can sign up without creating an organization", "points": 1 }
+      ]
+    },
+    {
+      "id": "pricing",
+      "name": "Pricing",
+      "description": "Can an agent operate autonomously without upfront payment or contracts?",
+      "tier": "public",
+      "checks": [
+        { "id": "has_free_tier", "label": "Has a free tier", "points": 1 },
+        { "id": "usage_based_pricing", "label": "Usage-based pricing available", "points": 1 },
+        { "id": "no_minimum_contract", "label": "No minimum contract or commitment", "points": 1 },
+        { "id": "pricing_public", "label": "Pricing page is public (no 'contact sales')", "points": 1 },
+        { "id": "free_tier_sufficient", "label": "Free tier sufficient for testing (not just a trial)", "points": 1 }
+      ]
+    },
+    {
+      "id": "tooling",
+      "name": "Agent Tooling",
+      "description": "How well does the API work for non-human consumers?",
+      "tier": "paid",
+      "checks": [
+        { "id": "sdk_2_plus_langs", "label": "SDK available in 2+ languages", "points": 1 },
+        { "id": "structured_errors", "label": "Structured error responses (JSON with error codes)", "points": 1 },
+        { "id": "idempotency_support", "label": "Idempotency support on write endpoints", "points": 1 },
+        { "id": "pagination", "label": "Pagination on list endpoints", "points": 1 },
+        { "id": "webhook_support", "label": "Webhook/event support", "points": 1 },
+        { "id": "sandbox_mode", "label": "Sandbox or test mode available", "points": 1 },
+        { "id": "rate_limit_headers", "label": "Rate limit headers in responses", "points": 1 },
+        { "id": "consistent_resource_naming", "label": "Consistent REST resource naming", "points": 1 }
+      ]
+    },
+    {
+      "id": "reliability",
+      "name": "Reliability",
+      "description": "Does the tool fail gracefully when an agent makes a mistake?",
+      "tier": "paid",
+      "checks": [
+        { "id": "meaningful_errors", "label": "Meaningful error messages (not just 500)", "points": 1 },
+        { "id": "retry_after_header", "label": "429 responses include Retry-After header", "points": 1 },
+        { "id": "uptime_sla", "label": "Documented uptime SLA (99.9%+)", "points": 1 },
+        { "id": "graceful_degradation", "label": "Graceful degradation under rate limits", "points": 1 },
+        { "id": "request_ids", "label": "Request IDs in responses for debugging", "points": 1 },
+        { "id": "versioned_api", "label": "API versioning supported", "points": 1 }
+      ]
+    }
+  ]
+}
