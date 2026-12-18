@@ -1,6 +1,7 @@
 # Agent Native Registry — Open Standard, CLI & `/sota` Skill (`anr-standard`)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+[![Agent Native Registry MCP connector](https://glama.ai/mcp/connectors/com.agentnativeregistry/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.agentnativeregistry/mcp)
 
 The open-source specification, deterministic URL auditor (`anr-audit`), stdio MCP bridge (`anr-mcp`), and `/sota` agent skill behind **[Agent Native Registry](https://agentnativeregistry.com)**—the meta-MCP discovery index of **1,450+ software APIs & physical-commerce vendors** and **1,300+ verified first-party MCP server endpoints**.
 
@@ -46,6 +47,12 @@ For stdio-only MCP clients:
 - `get_mcp_endpoints` — Verified first-party MCP URLs & ready-to-paste config by tool name or MECE category.
 - `audit_tool_url` — Live deterministic Tier-1 HTTP & Official MCP Registry probe on any URL (~3s).
 - `search_tools` / `recommend_tools` / `get_score` / `compare_tools` / `get_connection_info` / `list_categories` / `get_tool_schema`.
+
+### Try Online on Glama
+
+You can browse all 10 tools, inspect endpoint health/quality scores, and test the server live in [MCP Inspector](https://glama.ai/mcp/inspector) via our Glama listings:
+- Remote connector: [glama.ai/mcp/connectors/com.agentnativeregistry/mcp](https://glama.ai/mcp/connectors/com.agentnativeregistry/mcp)
+- Open-source package: [glama.ai/mcp/servers/cushmachine/anr-standard](https://glama.ai/mcp/servers/cushmachine/anr-standard)
 
 ---
 
